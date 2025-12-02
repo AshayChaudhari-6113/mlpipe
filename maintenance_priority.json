@@ -1,0 +1,2202 @@
+[
+    {
+        "vehicle_id": "V-2980",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 128.16,
+            "vibration_level": 4.5,
+            "oil_pressure": 23.97,
+            "rpm": 4430
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2977",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 112.8,
+            "vibration_level": 3.19,
+            "oil_pressure": 24.79,
+            "rpm": 3930
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2974",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 115.0,
+            "vibration_level": 3.24,
+            "oil_pressure": 22.29,
+            "rpm": 4929
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1029",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 125.07,
+            "vibration_level": 3.21,
+            "oil_pressure": 24.9,
+            "rpm": 4417
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1026",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 129.62,
+            "vibration_level": 3.46,
+            "oil_pressure": 19.33,
+            "rpm": 4907
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2965",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 129.55,
+            "vibration_level": 3.91,
+            "oil_pressure": 17.51,
+            "rpm": 3676
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2960",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 113.36,
+            "vibration_level": 3.04,
+            "oil_pressure": 21.73,
+            "rpm": 3920
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2959",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 116.75,
+            "vibration_level": 4.3,
+            "oil_pressure": 15.91,
+            "rpm": 4853
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2956",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 106.21,
+            "vibration_level": 3.9,
+            "oil_pressure": 22.62,
+            "rpm": 3622
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2954",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 123.52,
+            "vibration_level": 4.32,
+            "oil_pressure": 12.04,
+            "rpm": 4573
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2953",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 108.67,
+            "vibration_level": 3.73,
+            "oil_pressure": 18.22,
+            "rpm": 4051
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2945",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 115.79,
+            "vibration_level": 3.1,
+            "oil_pressure": 12.85,
+            "rpm": 4821
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2943",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 108.98,
+            "vibration_level": 4.53,
+            "oil_pressure": 10.88,
+            "rpm": 4592
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2937",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 116.04,
+            "vibration_level": 3.45,
+            "oil_pressure": 12.32,
+            "rpm": 3828
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2934",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 122.75,
+            "vibration_level": 3.1,
+            "oil_pressure": 11.68,
+            "rpm": 3553
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2932",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 126.06,
+            "vibration_level": 4.72,
+            "oil_pressure": 12.19,
+            "rpm": 4849
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2928",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 116.32,
+            "vibration_level": 3.65,
+            "oil_pressure": 13.72,
+            "rpm": 4367
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2926",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 111.05,
+            "vibration_level": 4.15,
+            "oil_pressure": 11.4,
+            "rpm": 3594
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2920",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 116.3,
+            "vibration_level": 4.71,
+            "oil_pressure": 12.35,
+            "rpm": 3910
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1047",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 119.38,
+            "vibration_level": 4.41,
+            "oil_pressure": 18.92,
+            "rpm": 4312
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1039",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 114.65,
+            "vibration_level": 4.13,
+            "oil_pressure": 16.42,
+            "rpm": 4473
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1038",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 114.65,
+            "vibration_level": 4.56,
+            "oil_pressure": 16.4,
+            "rpm": 3507
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2919",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 122.26,
+            "vibration_level": 4.32,
+            "oil_pressure": 16.32,
+            "rpm": 3526
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2918",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 113.3,
+            "vibration_level": 3.83,
+            "oil_pressure": 14.49,
+            "rpm": 4821
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2917",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 126.78,
+            "vibration_level": 3.17,
+            "oil_pressure": 12.7,
+            "rpm": 3682
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2916",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 120.69,
+            "vibration_level": 4.28,
+            "oil_pressure": 24.39,
+            "rpm": 4266
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2912",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 128.94,
+            "vibration_level": 4.5,
+            "oil_pressure": 10.21,
+            "rpm": 3669
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2906",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 122.56,
+            "vibration_level": 4.11,
+            "oil_pressure": 10.95,
+            "rpm": 4452
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2902",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 125.64,
+            "vibration_level": 3.27,
+            "oil_pressure": 11.21,
+            "rpm": 4826
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2901",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 108.53,
+            "vibration_level": 3.11,
+            "oil_pressure": 10.91,
+            "rpm": 3844
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2895",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 124.78,
+            "vibration_level": 3.88,
+            "oil_pressure": 13.85,
+            "rpm": 3944
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2893",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 105.68,
+            "vibration_level": 4.76,
+            "oil_pressure": 19.75,
+            "rpm": 4163
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2890",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 105.24,
+            "vibration_level": 3.35,
+            "oil_pressure": 10.94,
+            "rpm": 4543
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2889",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 107.48,
+            "vibration_level": 4.93,
+            "oil_pressure": 14.93,
+            "rpm": 4433
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1063",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 120.45,
+            "vibration_level": 3.82,
+            "oil_pressure": 12.23,
+            "rpm": 4640
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1062",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 112.0,
+            "vibration_level": 3.61,
+            "oil_pressure": 18.83,
+            "rpm": 3699
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1051",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 119.96,
+            "vibration_level": 4.58,
+            "oil_pressure": 23.92,
+            "rpm": 4031
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1050",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 129.08,
+            "vibration_level": 3.99,
+            "oil_pressure": 21.63,
+            "rpm": 3673
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1048",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 116.46,
+            "vibration_level": 4.97,
+            "oil_pressure": 22.75,
+            "rpm": 3846
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2884",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 128.96,
+            "vibration_level": 3.4,
+            "oil_pressure": 24.34,
+            "rpm": 4169
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2879",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 124.3,
+            "vibration_level": 4.08,
+            "oil_pressure": 14.73,
+            "rpm": 4137
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2876",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 120.71,
+            "vibration_level": 4.52,
+            "oil_pressure": 15.19,
+            "rpm": 3605
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2872",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 108.33,
+            "vibration_level": 4.71,
+            "oil_pressure": 16.73,
+            "rpm": 4413
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2865",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 106.57,
+            "vibration_level": 4.8,
+            "oil_pressure": 15.96,
+            "rpm": 4860
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2862",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 125.76,
+            "vibration_level": 3.3,
+            "oil_pressure": 23.49,
+            "rpm": 4462
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2861",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 116.55,
+            "vibration_level": 4.65,
+            "oil_pressure": 14.68,
+            "rpm": 4282
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2855",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 112.76,
+            "vibration_level": 4.64,
+            "oil_pressure": 18.16,
+            "rpm": 4389
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2850",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 110.48,
+            "vibration_level": 3.78,
+            "oil_pressure": 11.82,
+            "rpm": 4000
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2849",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 106.1,
+            "vibration_level": 3.85,
+            "oil_pressure": 11.56,
+            "rpm": 3965
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2847",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 114.9,
+            "vibration_level": 4.24,
+            "oil_pressure": 15.06,
+            "rpm": 4351
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2844",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 128.11,
+            "vibration_level": 3.33,
+            "oil_pressure": 15.58,
+            "rpm": 3942
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2840",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 112.46,
+            "vibration_level": 3.99,
+            "oil_pressure": 13.54,
+            "rpm": 3619
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1077",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 128.35,
+            "vibration_level": 3.63,
+            "oil_pressure": 14.74,
+            "rpm": 3545
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1066",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 121.98,
+            "vibration_level": 4.74,
+            "oil_pressure": 10.45,
+            "rpm": 4050
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1064",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 124.62,
+            "vibration_level": 3.65,
+            "oil_pressure": 11.25,
+            "rpm": 4213
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2837",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 106.39,
+            "vibration_level": 4.31,
+            "oil_pressure": 11.52,
+            "rpm": 3970
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2832",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 125.82,
+            "vibration_level": 3.11,
+            "oil_pressure": 16.08,
+            "rpm": 3809
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2823",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 107.16,
+            "vibration_level": 3.44,
+            "oil_pressure": 20.94,
+            "rpm": 4460
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2816",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 114.69,
+            "vibration_level": 3.43,
+            "oil_pressure": 16.85,
+            "rpm": 4064
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2800",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 126.86,
+            "vibration_level": 3.73,
+            "oil_pressure": 10.41,
+            "rpm": 4162
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2791",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 107.09,
+            "vibration_level": 3.54,
+            "oil_pressure": 24.7,
+            "rpm": 4997
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2788",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 122.36,
+            "vibration_level": 3.89,
+            "oil_pressure": 17.33,
+            "rpm": 3524
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2787",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 128.09,
+            "vibration_level": 3.51,
+            "oil_pressure": 20.56,
+            "rpm": 4772
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2779",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 129.95,
+            "vibration_level": 4.84,
+            "oil_pressure": 12.07,
+            "rpm": 4497
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2773",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 124.54,
+            "vibration_level": 3.63,
+            "oil_pressure": 10.44,
+            "rpm": 4215
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2772",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 129.54,
+            "vibration_level": 4.25,
+            "oil_pressure": 12.19,
+            "rpm": 4268
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2769",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 112.68,
+            "vibration_level": 3.94,
+            "oil_pressure": 24.92,
+            "rpm": 3934
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2765",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 126.41,
+            "vibration_level": 4.68,
+            "oil_pressure": 19.65,
+            "rpm": 4991
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1093",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 125.49,
+            "vibration_level": 4.57,
+            "oil_pressure": 23.61,
+            "rpm": 4199
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1081",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 120.35,
+            "vibration_level": 4.64,
+            "oil_pressure": 21.97,
+            "rpm": 3908
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1080",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 115.28,
+            "vibration_level": 4.73,
+            "oil_pressure": 15.65,
+            "rpm": 4635
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2758",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 108.84,
+            "vibration_level": 3.44,
+            "oil_pressure": 22.28,
+            "rpm": 3593
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2746",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 114.46,
+            "vibration_level": 3.23,
+            "oil_pressure": 11.44,
+            "rpm": 4007
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2743",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 123.84,
+            "vibration_level": 3.42,
+            "oil_pressure": 23.4,
+            "rpm": 4712
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2728",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 107.58,
+            "vibration_level": 3.16,
+            "oil_pressure": 14.74,
+            "rpm": 4532
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2727",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 113.96,
+            "vibration_level": 4.15,
+            "oil_pressure": 12.53,
+            "rpm": 4331
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2722",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 118.48,
+            "vibration_level": 4.15,
+            "oil_pressure": 24.61,
+            "rpm": 4000
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2721",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 105.79,
+            "vibration_level": 4.89,
+            "oil_pressure": 24.62,
+            "rpm": 3871
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2717",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 118.29,
+            "vibration_level": 4.76,
+            "oil_pressure": 15.15,
+            "rpm": 3913
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2710",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 126.0,
+            "vibration_level": 4.27,
+            "oil_pressure": 23.37,
+            "rpm": 4615
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2705",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 126.81,
+            "vibration_level": 3.29,
+            "oil_pressure": 11.77,
+            "rpm": 4276
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2703",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 115.27,
+            "vibration_level": 3.68,
+            "oil_pressure": 18.54,
+            "rpm": 4265
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2702",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 114.53,
+            "vibration_level": 3.14,
+            "oil_pressure": 13.68,
+            "rpm": 4080
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1098",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 109.7,
+            "vibration_level": 3.04,
+            "oil_pressure": 11.45,
+            "rpm": 4131
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2693",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 120.33,
+            "vibration_level": 4.78,
+            "oil_pressure": 14.91,
+            "rpm": 4444
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2690",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 111.56,
+            "vibration_level": 4.43,
+            "oil_pressure": 24.91,
+            "rpm": 3798
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2688",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 115.22,
+            "vibration_level": 4.84,
+            "oil_pressure": 21.2,
+            "rpm": 4232
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2681",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 111.85,
+            "vibration_level": 4.42,
+            "oil_pressure": 18.28,
+            "rpm": 4408
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2679",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 105.36,
+            "vibration_level": 4.36,
+            "oil_pressure": 12.61,
+            "rpm": 4064
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2673",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 115.96,
+            "vibration_level": 3.93,
+            "oil_pressure": 17.01,
+            "rpm": 3500
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2664",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 126.04,
+            "vibration_level": 3.66,
+            "oil_pressure": 14.19,
+            "rpm": 4310
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2662",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 127.43,
+            "vibration_level": 4.53,
+            "oil_pressure": 21.09,
+            "rpm": 4684
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2659",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 121.31,
+            "vibration_level": 3.66,
+            "oil_pressure": 14.81,
+            "rpm": 3721
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2658",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 119.43,
+            "vibration_level": 3.09,
+            "oil_pressure": 11.26,
+            "rpm": 4165
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2657",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 120.26,
+            "vibration_level": 3.41,
+            "oil_pressure": 10.02,
+            "rpm": 3939
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2650",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 113.57,
+            "vibration_level": 3.02,
+            "oil_pressure": 13.75,
+            "rpm": 4848
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2648",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 129.21,
+            "vibration_level": 4.47,
+            "oil_pressure": 14.36,
+            "rpm": 3695
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2643",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 110.57,
+            "vibration_level": 4.67,
+            "oil_pressure": 16.54,
+            "rpm": 3997
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2638",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 128.11,
+            "vibration_level": 3.96,
+            "oil_pressure": 19.31,
+            "rpm": 4329
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2634",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 128.51,
+            "vibration_level": 3.3,
+            "oil_pressure": 11.45,
+            "rpm": 4027
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2624",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 125.83,
+            "vibration_level": 4.0,
+            "oil_pressure": 11.41,
+            "rpm": 4314
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2623",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 121.54,
+            "vibration_level": 4.17,
+            "oil_pressure": 12.21,
+            "rpm": 4166
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2616",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 108.05,
+            "vibration_level": 4.54,
+            "oil_pressure": 16.54,
+            "rpm": 4215
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2613",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 114.11,
+            "vibration_level": 3.62,
+            "oil_pressure": 11.11,
+            "rpm": 3866
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2611",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 127.25,
+            "vibration_level": 3.25,
+            "oil_pressure": 16.99,
+            "rpm": 4078
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2604",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 110.44,
+            "vibration_level": 4.9,
+            "oil_pressure": 11.57,
+            "rpm": 3885
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2589",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 124.2,
+            "vibration_level": 3.56,
+            "oil_pressure": 18.49,
+            "rpm": 4948
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2586",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 110.29,
+            "vibration_level": 3.38,
+            "oil_pressure": 16.67,
+            "rpm": 3673
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2585",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 106.29,
+            "vibration_level": 3.64,
+            "oil_pressure": 13.23,
+            "rpm": 4567
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2584",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 128.05,
+            "vibration_level": 3.19,
+            "oil_pressure": 19.33,
+            "rpm": 3701
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2581",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 110.27,
+            "vibration_level": 3.72,
+            "oil_pressure": 10.05,
+            "rpm": 4000
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2574",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 126.78,
+            "vibration_level": 4.39,
+            "oil_pressure": 16.87,
+            "rpm": 4098
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2572",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 128.65,
+            "vibration_level": 4.44,
+            "oil_pressure": 18.13,
+            "rpm": 4012
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2570",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 110.38,
+            "vibration_level": 3.8,
+            "oil_pressure": 22.03,
+            "rpm": 4873
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1141",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 129.88,
+            "vibration_level": 3.3,
+            "oil_pressure": 21.18,
+            "rpm": 4115
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1130",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 118.46,
+            "vibration_level": 4.95,
+            "oil_pressure": 20.93,
+            "rpm": 4456
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2563",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 127.63,
+            "vibration_level": 3.86,
+            "oil_pressure": 18.51,
+            "rpm": 4185
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2562",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 111.89,
+            "vibration_level": 4.42,
+            "oil_pressure": 16.91,
+            "rpm": 4871
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2560",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 109.15,
+            "vibration_level": 4.64,
+            "oil_pressure": 20.22,
+            "rpm": 3507
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2552",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 113.47,
+            "vibration_level": 4.18,
+            "oil_pressure": 20.4,
+            "rpm": 4168
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2546",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 105.3,
+            "vibration_level": 4.1,
+            "oil_pressure": 16.66,
+            "rpm": 4310
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2545",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 113.77,
+            "vibration_level": 3.95,
+            "oil_pressure": 11.66,
+            "rpm": 3842
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2543",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 122.19,
+            "vibration_level": 4.01,
+            "oil_pressure": 15.14,
+            "rpm": 4831
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2541",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 118.29,
+            "vibration_level": 4.46,
+            "oil_pressure": 23.32,
+            "rpm": 4496
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2535",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 124.84,
+            "vibration_level": 3.26,
+            "oil_pressure": 16.15,
+            "rpm": 3962
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2522",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 118.59,
+            "vibration_level": 3.67,
+            "oil_pressure": 10.38,
+            "rpm": 3709
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2513",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 128.29,
+            "vibration_level": 3.59,
+            "oil_pressure": 11.13,
+            "rpm": 3587
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2512",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 111.21,
+            "vibration_level": 4.14,
+            "oil_pressure": 22.78,
+            "rpm": 4330
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2507",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 113.57,
+            "vibration_level": 4.99,
+            "oil_pressure": 12.55,
+            "rpm": 4417
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2506",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 112.44,
+            "vibration_level": 3.2,
+            "oil_pressure": 16.7,
+            "rpm": 3727
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2505",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 118.11,
+            "vibration_level": 3.58,
+            "oil_pressure": 18.43,
+            "rpm": 4742
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2504",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 108.23,
+            "vibration_level": 4.47,
+            "oil_pressure": 11.38,
+            "rpm": 3958
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1153",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 124.06,
+            "vibration_level": 4.05,
+            "oil_pressure": 11.15,
+            "rpm": 4423
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1151",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 122.2,
+            "vibration_level": 4.54,
+            "oil_pressure": 19.0,
+            "rpm": 4759
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1147",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 121.91,
+            "vibration_level": 4.63,
+            "oil_pressure": 12.93,
+            "rpm": 3889
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1146",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 105.17,
+            "vibration_level": 3.92,
+            "oil_pressure": 23.66,
+            "rpm": 4878
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1145",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 123.21,
+            "vibration_level": 3.39,
+            "oil_pressure": 10.32,
+            "rpm": 3939
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2503",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 108.85,
+            "vibration_level": 3.7,
+            "oil_pressure": 13.89,
+            "rpm": 4630
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2502",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 121.01,
+            "vibration_level": 3.17,
+            "oil_pressure": 12.86,
+            "rpm": 4389
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2498",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 128.9,
+            "vibration_level": 3.65,
+            "oil_pressure": 23.97,
+            "rpm": 4563
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2497",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 111.71,
+            "vibration_level": 3.58,
+            "oil_pressure": 13.24,
+            "rpm": 4660
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2496",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 109.64,
+            "vibration_level": 4.72,
+            "oil_pressure": 12.47,
+            "rpm": 4791
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2495",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 115.26,
+            "vibration_level": 4.84,
+            "oil_pressure": 12.19,
+            "rpm": 4028
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2484",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 115.03,
+            "vibration_level": 4.07,
+            "oil_pressure": 14.83,
+            "rpm": 3614
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2473",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 113.09,
+            "vibration_level": 3.48,
+            "oil_pressure": 10.9,
+            "rpm": 4792
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1166",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 112.79,
+            "vibration_level": 4.59,
+            "oil_pressure": 21.77,
+            "rpm": 3546
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1163",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 112.93,
+            "vibration_level": 4.95,
+            "oil_pressure": 22.82,
+            "rpm": 4913
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1162",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 118.41,
+            "vibration_level": 4.54,
+            "oil_pressure": 14.51,
+            "rpm": 4546
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1160",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 119.13,
+            "vibration_level": 3.07,
+            "oil_pressure": 20.88,
+            "rpm": 4045
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2460",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 125.78,
+            "vibration_level": 3.81,
+            "oil_pressure": 20.32,
+            "rpm": 3793
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2457",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 112.87,
+            "vibration_level": 4.02,
+            "oil_pressure": 11.21,
+            "rpm": 4236
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2453",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 108.85,
+            "vibration_level": 4.32,
+            "oil_pressure": 15.4,
+            "rpm": 3582
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2446",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 122.13,
+            "vibration_level": 4.65,
+            "oil_pressure": 14.11,
+            "rpm": 4170
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2437",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 109.43,
+            "vibration_level": 3.04,
+            "oil_pressure": 14.42,
+            "rpm": 3884
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2435",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 126.11,
+            "vibration_level": 4.5,
+            "oil_pressure": 24.22,
+            "rpm": 4930
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2433",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 126.12,
+            "vibration_level": 3.2,
+            "oil_pressure": 16.53,
+            "rpm": 4176
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2425",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 122.22,
+            "vibration_level": 3.95,
+            "oil_pressure": 14.92,
+            "rpm": 3549
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2422",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 119.34,
+            "vibration_level": 4.66,
+            "oil_pressure": 14.76,
+            "rpm": 4788
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2418",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 118.27,
+            "vibration_level": 3.44,
+            "oil_pressure": 15.51,
+            "rpm": 3738
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2415",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 113.87,
+            "vibration_level": 3.78,
+            "oil_pressure": 15.99,
+            "rpm": 4414
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2413",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 108.93,
+            "vibration_level": 4.83,
+            "oil_pressure": 16.07,
+            "rpm": 3608
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2409",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 107.11,
+            "vibration_level": 4.87,
+            "oil_pressure": 17.98,
+            "rpm": 4447
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1189",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 120.97,
+            "vibration_level": 4.17,
+            "oil_pressure": 14.99,
+            "rpm": 4336
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1180",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 117.95,
+            "vibration_level": 4.65,
+            "oil_pressure": 16.83,
+            "rpm": 3576
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2406",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 126.24,
+            "vibration_level": 3.26,
+            "oil_pressure": 19.41,
+            "rpm": 3749
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2391",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 111.4,
+            "vibration_level": 4.8,
+            "oil_pressure": 24.09,
+            "rpm": 4474
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2389",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 106.14,
+            "vibration_level": 3.55,
+            "oil_pressure": 22.96,
+            "rpm": 4192
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2388",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 129.51,
+            "vibration_level": 4.48,
+            "oil_pressure": 20.17,
+            "rpm": 3807
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2377",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 105.25,
+            "vibration_level": 3.23,
+            "oil_pressure": 12.49,
+            "rpm": 4925
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2364",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 107.02,
+            "vibration_level": 4.37,
+            "oil_pressure": 15.92,
+            "rpm": 4676
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2361",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 112.22,
+            "vibration_level": 3.97,
+            "oil_pressure": 24.87,
+            "rpm": 4783
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2358",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 117.23,
+            "vibration_level": 3.69,
+            "oil_pressure": 21.09,
+            "rpm": 4971
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2349",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 128.15,
+            "vibration_level": 4.25,
+            "oil_pressure": 18.6,
+            "rpm": 3738
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2348",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 122.39,
+            "vibration_level": 3.76,
+            "oil_pressure": 24.95,
+            "rpm": 3812
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2345",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 117.82,
+            "vibration_level": 4.92,
+            "oil_pressure": 18.03,
+            "rpm": 3657
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2341",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 121.8,
+            "vibration_level": 4.03,
+            "oil_pressure": 24.12,
+            "rpm": 4940
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2334",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 119.52,
+            "vibration_level": 4.2,
+            "oil_pressure": 13.02,
+            "rpm": 4079
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2333",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 109.48,
+            "vibration_level": 4.98,
+            "oil_pressure": 21.84,
+            "rpm": 3658
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-1193",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 123.75,
+            "vibration_level": 3.06,
+            "oil_pressure": 14.12,
+            "rpm": 4431
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2326",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 123.78,
+            "vibration_level": 4.75,
+            "oil_pressure": 21.05,
+            "rpm": 3622
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2322",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 112.26,
+            "vibration_level": 3.38,
+            "oil_pressure": 18.74,
+            "rpm": 4415
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2314",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 125.48,
+            "vibration_level": 3.59,
+            "oil_pressure": 22.05,
+            "rpm": 4975
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2313",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 111.4,
+            "vibration_level": 3.24,
+            "oil_pressure": 17.07,
+            "rpm": 4490
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2293",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 117.73,
+            "vibration_level": 3.87,
+            "oil_pressure": 19.93,
+            "rpm": 4179
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2286",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 126.24,
+            "vibration_level": 3.87,
+            "oil_pressure": 22.08,
+            "rpm": 3866
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2283",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 125.62,
+            "vibration_level": 4.99,
+            "oil_pressure": 18.51,
+            "rpm": 4784
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2281",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 115.23,
+            "vibration_level": 4.51,
+            "oil_pressure": 11.13,
+            "rpm": 4225
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2262",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 128.31,
+            "vibration_level": 4.24,
+            "oil_pressure": 14.34,
+            "rpm": 3719
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2261",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 125.03,
+            "vibration_level": 4.57,
+            "oil_pressure": 14.09,
+            "rpm": 4314
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2256",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 106.19,
+            "vibration_level": 4.06,
+            "oil_pressure": 24.18,
+            "rpm": 3757
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2242",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 124.27,
+            "vibration_level": 3.63,
+            "oil_pressure": 17.32,
+            "rpm": 4686
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2232",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 110.57,
+            "vibration_level": 4.27,
+            "oil_pressure": 21.33,
+            "rpm": 4582
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2218",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 108.77,
+            "vibration_level": 3.89,
+            "oil_pressure": 10.09,
+            "rpm": 4880
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2209",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 107.37,
+            "vibration_level": 3.19,
+            "oil_pressure": 20.4,
+            "rpm": 3968
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2205",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 116.43,
+            "vibration_level": 3.36,
+            "oil_pressure": 24.35,
+            "rpm": 4489
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2199",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 124.63,
+            "vibration_level": 3.3,
+            "oil_pressure": 17.25,
+            "rpm": 4938
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2195",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 122.89,
+            "vibration_level": 4.76,
+            "oil_pressure": 21.66,
+            "rpm": 3708
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2194",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 125.9,
+            "vibration_level": 4.87,
+            "oil_pressure": 20.56,
+            "rpm": 4026
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2192",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 114.8,
+            "vibration_level": 4.83,
+            "oil_pressure": 12.38,
+            "rpm": 4643
+        },
+        "status": "Critical"
+    },
+    {
+        "vehicle_id": "V-2189",
+        "maintenance_probability": 1.0,
+        "sensor_data": {
+            "engine_temperature": 105.38,
+            "vibration_level": 3.96,
+            "oil_pressure": 22.24,
+            "rpm": 3724
+        },
+        "status": "Critical"
+    }
+]
